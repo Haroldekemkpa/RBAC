@@ -4,9 +4,6 @@ A full-stack, multi-role task management web application. Teams can create proje
 
 > **Note:** This is a portfolio/demo project. All data is generic sample data — it contains no real users, companies, or confidential information.
 
-**Live demo:** _add your deployed URL here_
-**Repository:** _add your GitHub repo URL here_
-
 ---
 
 ## Features

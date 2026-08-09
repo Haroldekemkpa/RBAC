@@ -33,7 +33,7 @@ A full-stack, multi-role task management web application. Teams can create proje
 ## Tech Stack
 
 **Frontend**
-- Next.js (React) with TypeScript
+- TypeScript
 - Tailwind CSS
 
 **Backend**
